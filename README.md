@@ -1,8 +1,10 @@
 # JPFL TX System
 
-JPFL TX System — Japanese river flood information bridge to Meshtastic.
+JPFL TX System — MLIT river telemetry bridge to Meshtastic: per-station water-level threshold exceedances, in English.
 
-国土交通省「川の防災情報」（river.go.jp）が公開している河川水位の基準超過情報を取得し、英語に整形して Meshtastic の JPFL チャンネルへ送信する単独システムです。JPEQ TX System（地震・津波・気象）の河川氾濫版にあたります。
+国土交通省「川の防災情報」（river.go.jp）が公開している河川テレメトリー情報（観測所ごとの水位と、各観測所に定められた基準水位の超過状況）を取得し、英語に整形して Meshtastic の JPFL チャンネルへ送信する単独システムです。
+
+JPEQ TX System とは情報源も粒度も異なります。JPEQ が気象庁の情報を一次細区分という地域単位で扱うのに対し、JPFL が扱うのは観測所単位の実測水位です。
 
 ## 動作
 
